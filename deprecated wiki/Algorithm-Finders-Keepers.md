@@ -97,6 +97,26 @@ If you found this page useful, you can give thanks by copying and pasting this o
 
 **`Thanks @Rafase282 @JamesKee for your help with Algorithm: Finders Keepers`**
 
+## :rotating_light: Advanced Code Solution:
+
+```javascript
+function findElement(arr, func) {
+
+  return(arr.find(func));
+
+}
+```
+
+
+### Code Explanation:
+
+The find() method returns the value of the first element in an array that pass a test.
+
+#### Relevant Links
+
+- [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/find)
+### :trophy: Credits:
+
 ## :clipboard: NOTES FOR CONTRIBUTIONS:
 
 - :warning: **DO NOT** add solutions that are similar to any existing solutions. If you think it is **_similar but better_**, then try to merge (or replace) the existing similar solution.
